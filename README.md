@@ -1,5 +1,7 @@
 # Federico Lomazzi
 
+Sito e documentazione dei progetti: <https://www.lomazzifederico.it>
+
 ### Software Development | Electronics | AI Systems | Automation
 
 Based in Turin, Italy.
@@ -35,7 +37,3 @@ Guided deployment of a personal, self-hosted AI chat using LibreChat and OpenRou
 - Web applications and database systems
 - Electronics and hardware-software integration
 - Browser-based 3D environments and simulations
-
-## Website
-
-[www.lomazzifederico.it](https://www.lomazzifederico.it/)
