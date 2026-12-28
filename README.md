@@ -1,19 +1,41 @@
-# Hi, I'm Federico Lomazzi
+# Federico Lomazzi
 
-Software developer and electronics specialist based in Turin, Italy.
-I build software, automation systems, AI integrations and experimental applications.
+### Software Development | Electronics | AI Systems | Automation
 
-## Featured projects
+Based in Turin, Italy.
 
-- [Liberanos](https://github.com/lomazzi/liberanos) - guided deployment of a self-hosted AI chat on your own VPS using LibreChat and OpenRouter. [Get started](https://lomazzi.github.io/liberanos/).
-- [Santa's Race](https://github.com/lomazzi/santasrace) - 3D Christmas racing game for the browser.
-- [Raspberry Pi Translator](https://github.com/lomazzi/rpi-translator) - simultaneous translation with Raspberry Pi and Chromium.
-- [PocketSphinx Bash](https://github.com/lomazzi/pocketsphinxbash) - installation and configuration automation for speech recognition.
+I design and develop software, electronics and integrated technological systems with a focus on solving real-world problems.
 
-## Areas of interest
+My work spans business applications, system automation, artificial intelligence, self-hosted infrastructures and experimental interactive environments.
 
-AI integration, self-hosting, privacy, electronics, software development, automation and experimental interfaces.
+## Featured project: Liberanos
 
-## More about my work
+**Your AI. Your server. Your choice.**
 
-[Personal website and technical articles](https://lomazzifederico.it/)
+Guided deployment of a personal, self-hosted AI chat using LibreChat and OpenRouter.
+
+- [GitHub repository](https://github.com/lomazzi/liberanos)
+- [Installation website](https://lomazzi.github.io/liberanos/)
+
+## Other projects
+
+| Project | Description |
+|---|---|
+| [Santa's Race](https://github.com/lomazzi/santasrace) | 3D browser racing game |
+| [Raspberry Pi Translator](https://github.com/lomazzi/rpi-translator) | Simultaneous translation system |
+| [PocketSphinx Bash](https://github.com/lomazzi/pocketsphinxbash) | Speech recognition setup automation |
+
+## Technical interests
+
+- Artificial intelligence and agentic systems
+- AI integration and orchestration
+- Self-hosted infrastructures and digital autonomy
+- Linux systems and automation
+- PHP, JavaScript, Python, Bash and PowerShell
+- Web applications and database systems
+- Electronics and hardware-software integration
+- Browser-based 3D environments and simulations
+
+## Website
+
+[www.lomazzifederico.it](https://www.lomazzifederico.it/)
