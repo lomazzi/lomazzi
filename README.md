@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Federico Lomazzi
 
-<!--
-**lomazzi/lomazzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer and electronics specialist based in Turin, Italy.
+I build software, automation systems, AI integrations and experimental applications.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Liberanos](https://github.com/lomazzi/liberanos) - guided deployment of a self-hosted AI chat on your own VPS using LibreChat and OpenRouter. [Get started](https://lomazzi.github.io/liberanos/).
+- [Santa's Race](https://github.com/lomazzi/santasrace) - 3D Christmas racing game for the browser.
+- [Raspberry Pi Translator](https://github.com/lomazzi/rpi-translator) - simultaneous translation with Raspberry Pi and Chromium.
+- [PocketSphinx Bash](https://github.com/lomazzi/pocketsphinxbash) - installation and configuration automation for speech recognition.
+
+## Areas of interest
+
+AI integration, self-hosting, privacy, electronics, software development, automation and experimental interfaces.
+
+## More about my work
+
+[Personal website and technical articles](https://lomazzifederico.it/)
